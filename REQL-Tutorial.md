@@ -1,32 +1,12 @@
-- [Motivation of using REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#motivation-of-using-reql)
-- [Brief overview of REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#brief-overview-of-reql)
-- [Standard RegEx operators in REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#standard-regex-operators-in-reql)
-	- [Simple patterns](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#simple-patterns)
-	- [Any character and escape characters](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#any-character-and-escape-characters)
-	- [Character sets](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#character-sets)
-	- [Disjunction and optional](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#disjunction-and-optional)
-	- [Repetitions and quantifiers](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#repetitions-and-quantifiers)
-	- [Special character sets and special symbols](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#special-character-sets-and-special-symbols)
-- [Capturing variables](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#capturing-variables)
-	- [Variables, matches, and spans](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#variables-matches-and-spans)
-	- [Use and restrictions of variables](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#use-and-restrictions-of-variables)
-	- [All matches and without duplicates](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#all-matches-and-without-duplicates)
-	- [Specification of REQL queries under all matches](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#specification-of-reql-queries-under-all-matches)
-	- [The beginning and end of a document](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#the-beginning-and-end-of-a-document)
-- [Some practical REQL use cases](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#some-practical-reql-use-cases)
-	- [DNA sequences](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#dna-sequences)
-	- [Linguistic analysis](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#linguistic-analysis)
-- [Multimatch capturing](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#multimatch-capturing)
-	- [Motivation of using multimatch capturing](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#motivation-of-using-multimatch-capturing)
-	- [Multimatch = list of spans](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#multimatch--list-of-spans)
-	- [Repeating variables in sequences](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#repeating-variables-in-sequences)
-	- [Using repetitions or quantifiers over variables](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#using-repetitions-or-quantifiers-over-variables)
-	- [Using disjunctions or optionals over variables](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#using-disjunctions-or-optionals-over-variables)
-	- [More examples for multimatch capturing](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#more-examples-for-multimatch-capturing)
-
 What is the motivation for learning and using REQL? How does REQL relate to RegEx patterns? What are the new features of REmatch compared to standard RegEx engines? 
 
 This tutorial will teach you how to use **REQL** (Regular Expressions Query Language) by running examples in REmatch's web interface. We start this tutorial by showing some motivation for learning and using REQL. After this motivation, we go into REQL, beginning with a brief overview of the operators and their relation to RegEx patterns. Then we divide the technical content of this tutorial into three parts: (1) learning RegEx operators in REQL, (2) learning how to use variables in REQL and capture all matches, and (3) learning how to use multimatch capturing. If you are familiar with RegEx patterns, you can move directly to parts (2) and (3) to learn the new features of REmatch compared to standard RegEx engines. 
+
+- [Motivation of using REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#motivation-of-using-reql)
+- [Brief overview of REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#brief-overview-of-reql)
+- [Standard RegEx operators in REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#standard-regex-operators-in-reql)
+- [Some practical REQL use cases](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#some-practical-reql-use-cases)
+- [Multimatch capturing](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#multimatch-capturing)
 
 ## Motivation of using REQL
 
