@@ -1,5 +1,11 @@
 ![Logo](https://github.com/REmatchChile/REmatch-docs/blob/main/rematch.png)
 
+1. [What is REmatch?](https://github.com/REmatchChile/REmatch/wiki#what-is-rematch)
+2. [Another library for RegEx?](https://github.com/REmatchChile/REmatch/wiki#another-library-for-regex)
+3. [More outputs more time?](https://github.com/REmatchChile/REmatch/wiki#more-outputs-more-time)
+4. [Beyond RegEx?]
+5. [Try REmatch!]
+
 ## What is REmatch?
 
 **REmatch** is a novel C++/Python library for extracting information from plain documents by using his query language **REQL** (for *Regular Expressions Query Language*). The syntax of REQL is almost identical to that of standard RegEx libraries (like POSIX or PCRE), except for the treatment of capture variables (refered as capture groups in RegEx). This stems from the design philosophy behind REmatch: It is a library made to extract data from text. This is somewhat complementary to the main focus of standard RegEx libraries, whose main objective is to search for a pattern inside of a document.
@@ -42,7 +48,7 @@ What is more important is that with this query, REmatch outputs a huge number of
 
 Given its design philosophy, REmatch also does not suffer from the [catastrophic backtracking](https://www.regular-expressions.info/catastrophic.html) issue many RegEx engines are susceptible to. In a nutshell, REmatch can run even faster than standard RegEx libraries and finds more outputs at the same time!
 
-## Beyond RegEx with multimatch capturing
+## Beyond RegEx?
 
 REmatch goes even beyond the capabilities of any RegEx library by introducing the novel idea of **MultiMatch**. In a nutshell, multimatch capturing allows you to extract lists of spans in variables, and then, with one match, one can capture an unbounded number of spans! This unique feature is helpful when extracting an unbounded number of fields or optional fields from data, which one cannot do with normal matches. 
 
