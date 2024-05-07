@@ -18,8 +18,8 @@
 1. [[Home]]
 2. [[Automata in REmatch]]
 3. Modules
-- [[Rewriting Module]]
-- [[Filtering Module]]
-- [[Output Module]]
-- [[Evaluation Module]]
-- [[DET Module]]
+	- [[Rewriting Module]]
+	- [[Filtering Module]]
+	- [[Output Module]]
+	- [[Evaluation Module]]
+	- [[DET Module]]
