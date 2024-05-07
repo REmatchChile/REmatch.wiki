@@ -35,12 +35,12 @@
 
 ## Python library
 
-***
+- TODO
 
-# Developer guide
-1. [[Home]]
-2. [[Automata in REmatch]]
-3. Modules
+## Developer guide
+- [[Home]]
+- [[Automata in REmatch]]
+- Modules
 	- [[Rewriting Module]]
 	- [[Filtering Module]]
 	- [[Output Module]]
