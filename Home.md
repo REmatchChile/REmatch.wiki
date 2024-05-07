@@ -1,4 +1,6 @@
-# What is REmatch?
+![Logo](https://github.com/REmatchChile/REmatch-docs/blob/main/rematch.png)
+
+## What is REmatch?
 
 **REmatch** is a novel C++/Python library for extracting information from plain documents by using his query language **REQL** (for *Regular Expressions Query Language*). The syntax of REQL is almost identical to that of standard RegEx libraries (like POSIX or PCRE), except for the treatment of capture variables (refered as capture groups in RegEx). This stems from the design philosophy behind REmatch: It is a library made to extract data from text. This is somewhat complementary to the main focus of standard RegEx libraries, whose main objective is to search for a pattern inside of a document.
 
