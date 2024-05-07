@@ -33,9 +33,9 @@
 	- [Using disjunctions or optionals over variables](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#using-disjunctions-or-optionals-over-variables)
 	- [More examples for multimatch capturing](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#more-examples-for-multimatch-capturing)
 
-## Python library
+## [[Python library]]
 
-- TODO
+- WIP
 
 ## Developer guide
 - [[Home]]
