@@ -5,6 +5,7 @@ This tutorial will teach you how to use **REQL** (Regular Expressions Query Lang
 - [Motivation of using REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#motivation-of-using-reql)
 - [Brief overview of REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#brief-overview-of-reql)
 - [Standard RegEx operators in REQL](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#standard-regex-operators-in-reql)
+- [Capturing variables](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#capturing-variables)
 - [Some practical REQL use cases](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#some-practical-reql-use-cases)
 - [Multimatch capturing](https://github.com/REmatchChile/REmatch/wiki/REQL-Tutorial#multimatch-capturing)
 
