@@ -12,7 +12,6 @@
 
 1. [[REQL Tutorial]]
 2. Python library
-3. C++ library
 
 ***
 
