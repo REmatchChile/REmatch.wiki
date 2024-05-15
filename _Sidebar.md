@@ -38,7 +38,7 @@
 - WIP
 
 ## Developer guide
-- [[Home]]
+- [[Developer Home]]
 - [[Automata in REmatch]]
 - Modules
 	- [[Rewriting Module]]
