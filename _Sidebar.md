@@ -37,10 +37,11 @@
 
 - [Quick introduction](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#quick-introduction)
 - [Finding matches](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#finding-matches)
--- [The match object: group and span](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#the-match-object-group-and-span)
--- [Iterating through all variables](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#iterating-through-all-variables)
--- [No variables: the empty match](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#no-variables-the-empty-match)
--- [The object Query: finditer, findone, or check](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#the-object-query-finditer-findone-or-check)
+	- [The match object: group and span](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#the-match-object-group-and-span)
+	- [Iterating through all variables](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#iterating-through-all-variables)
+	- [No variables: the empty match](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#no-variables-the-empty-match)
+	- [The object Query: finditer, findone, or check](https://github.com/REmatchChile/REmatch/wiki/pyREmatch-tutorial#the-object-query-finditer-findone-or-check)
+
 ## Developer guide
 - [[Developer Home]]
 - [[Automata in REmatch]]
