@@ -8,7 +8,7 @@ pyREmatch is designed to be compatible with a wide range of operating systems, i
 
 The following explains how to use the pyRematch library in Python. We assume you already read REmatch's tutorial (in this wiki or at [https://rematch.cl/tutorial](https://rematch.cl/tutorial)) and are familiar with writing REQL queries. 
 
-## Quick introduction to pyREmatch
+## Quick introduction
 
 To quickly test pyREmatch, try the following code. 
 ```python
