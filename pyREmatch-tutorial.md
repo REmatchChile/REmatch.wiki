@@ -1,5 +1,3 @@
-# pyREmatch Tutorial
-
 pyREmatch is the port of REmatch for Python. For installing the last release version from PyPI, run:
 
     pip install pyrematch
