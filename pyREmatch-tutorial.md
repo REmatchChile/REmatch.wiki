@@ -47,7 +47,7 @@ match_iterator = query.finditer(document)
 ```
 that retrieves an iterator that allows you to loop over all matches and do what you want to fulfill your data-intensive task. In the code above, we print the string captured by each match. Simple as that!
 
-## Finding matches with pyREmatch
+## Finding matches
 
 ### The match object: group and span
 
